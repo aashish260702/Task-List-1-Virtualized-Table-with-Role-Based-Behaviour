@@ -1,0 +1,151 @@
+.virtual-table {
+  background: #fff;
+  border: 1px solid #ccd;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.table-header,
+.table-row,
+.group-header {
+  display: flex;
+  align-items: center;
+ 
+  height: 40px;
+  line-height: 38px;
+}
+
+.table-header {
+  background: #eef;
+  font-weight: bold;
+  border-bottom: 2px solid #aabbcc;
+  user-select: none;
+  z-index: 3;
+}
+
+.group-header {
+  background: #fcf0c0;
+  cursor: pointer;
+  font-size: 16px;
+  padding-left: 10px;
+  border-bottom: 1px solid #eac;
+  user-select: none;
+}
+
+.cell {
+  flex: 1;
+  padding: 0 10px;
+  border-bottom: 1px solid #eee;
+  min-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.table-row {
+  border-bottom: 1px solid #f8f8f8;
+  background: #fff;
+  cursor: pointer;
+  transition: background 0.15s;
+  outline-offset: -2px;
+  outline-width: 0;
+}
+
+.table-row.focused {
+  outline: 2px solid #2277ee;
+  background: #f0f7ff;
+  z-index: 1;
+}
+
+.table-row.expanded {
+  background: #f6fcff;
+}
+
+
+.table-row input[type='text'],
+.table-row input[type='email'] {
+  font-size: 14px;
+  padding: 4px 6px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  outline: none;
+}
+
+.table-row input[type='text']:focus,
+.table-row input[type='email']:focus {
+  border-color: #2277ee;
+  box-shadow: 0 0 4px #66aaff;
+}
+
+
+.table-row button {
+  margin-left: 6px;
+  padding: 4px 8px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid #bbb;
+  background: #f8f8f8;
+  border-radius: 3px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.table-row button:hover {
+  background-color: #eef3fb;
+  border-color: #3399ff;
+}
+
+.details-row {
+  padding: 6px 10px 4px 20px;
+  background: #e7f9ff;
+  flex-basis: 100%;
+  width: 100%;
+  border-top: 1px solid #bce;
+  font-size: 13px;
+  color: #1e3a5f;
+}
+
+.loader {
+  text-align: center;
+  padding: 12px;
+  font-style: italic;
+  color: #555;
+}
+
+.role-selector,
+.legend {
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.table-footer {
+  padding: 12px;
+  font-style: italic;
+  color: #666;
+  user-select: none;
+  background: #fafafa;
+}
+
+
+@media (max-width: 700px) {
+  .table-header,
+  .table-row,
+  .group-header {
+    font-size: 13px;
+  }
+  .cell {
+    min-width: 50px;
+    padding: 0 6px;
+  }
+  .table-row button {
+    padding: 3px 6px;
+    font-size: 12px;
+  }
+  .details-row {
+    font-size: 12px;
+  }
+}
